@@ -59,18 +59,18 @@ Las imágenes del funcionamiento de la aplicación se encuentran en la carpeta `
 
 ### Imagen 1. Registro del primer estudiante
 
-![Registro del primer estudiante](imagenes/img1.png)
+![Registro del primer estudiante](imagenes/img%201...png)
 
 Se muestra el registro de Ana Gómez, quien obtuvo un promedio de 90.00. Como su resultado es superior a 70, el sistema indica que está aprobada. También se observa la actualización del contador de aprobados.
 
 ### Imagen 2. Registro del segundo estudiante
 
-![Registro del segundo estudiante](imagenes/img2.png)
+![Registro del segundo estudiante](imagenes/img%202...png)
 
 En esta captura aparece el registro de Luis Peña, cuyo promedio fue de 65.00. Debido a que no alcanza la calificación mínima requerida, el sistema lo identifica como reprobado y presenta una advertencia.
 
 ### Imagen 3. Registro del tercer estudiante y resumen del curso
 
-![Registro del tercer estudiante y resumen del curso](imagenes/img3.png)
+![Registro del tercer estudiante y resumen del curso](imagenes/img%203...png)
 
 Se presenta el registro de Carla Díaz, quien obtuvo un promedio de 75.00 y fue aprobada. Además, se muestra el resumen final del curso con los resultados de los tres estudiantes registrados.
